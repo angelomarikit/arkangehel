@@ -6,7 +6,7 @@ import { LazyImage } from '../components/LazyImage';
 import { FounderSection } from '../components/FounderSection';
 import { RegistrationSection } from '../components/RegistrationSection';
 import { SectionHeading } from '../components/SectionHeading';
-import { HERO_MINISTRY_LINE } from '../content/visionMission';
+import { HERO_INTRO, HERO_MINISTRY_LINE } from '../content/visionMission';
 import { SITE_NAME } from '../lib/brand';
 import { collections, pickHighlightPhotos, siteMeta } from '../lib/collections';
 
@@ -86,12 +86,11 @@ export function HomePage() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.12 }}
-              className={`mx-auto mt-5 max-w-xl text-lg leading-relaxed ${
+              className={`mx-auto mt-5 max-w-3xl text-base leading-relaxed sm:text-lg ${
                 hero ? 'text-ivory/90 drop-shadow-[0_1px_10px_rgba(0,0,0,0.4)]' : 'text-navy/75'
               }`}
             >
-              A compassionate center of holistic healing, prayer, and wellness — serving as humble instruments
-              of God&apos;s grace.
+              {HERO_INTRO}
             </motion.p>
             <motion.div
               initial={{ opacity: 0, y: 16 }}

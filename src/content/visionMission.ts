@@ -3,6 +3,9 @@ export const ORGANIZATION_TAGLINE = 'Holistic Alternative Spiritual Healing Mini
 /** Hero eyebrow — full caps per brand */
 export const HERO_MINISTRY_LINE = 'HOLISTIC ALTERNATIVE SPIRITUAL HEALING MINISTRY';
 
+export const HERO_INTRO =
+  'TINIG NG ARKANGHEL is a non-stock, non-profit charitable organization dedicated to evangelization, holistic spiritual guidance, and community outreach. It provides traditional and alternative spiritual healing services, extends assistance to the poor and underprivileged, and promotes the responsible use of herbal medicine to support public health and overall well-being. Guided by faith, compassion, and integrity, the organization seeks to uplift lives and strengthen communities through service and spiritual empowerment.';
+
 export const scriptures = [
   {
     ref: 'Marcos 16:18',
