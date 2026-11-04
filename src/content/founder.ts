@@ -2,9 +2,9 @@ import { SITE_NAME } from '../lib/brand';
 
 export const founder = {
   name: 'Ancelin Jabin A. Arcangel',
-  role: 'Founder & Spiritual Ministry Leader',
+  role: 'Founder, Owner & Spiritual Ministry Leader',
   organization: SITE_NAME,
-  photoSrc: '/people/ancelin-advincula-arcangel.png',
+  photoSrc: '/people/ancelin-jabin-a-arcangel.png',
   photoAlt:
     'Portrait of Ancelin Jabin A. Arcangel, founder and spiritual ministry leader of Centro Tinig ng Arkanghel Inc.',
   paragraphs: [

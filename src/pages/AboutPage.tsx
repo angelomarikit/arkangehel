@@ -6,6 +6,7 @@ import { PageStats } from '../components/PageStats';
 import { SectionHeading } from '../components/SectionHeading';
 import { ContactDetails } from '../components/ContactDetails';
 import { VisionMissionSection } from '../components/VisionMissionSection';
+import { aboutGathering } from '../content/about';
 import { contact } from '../content/contact';
 import { ORGANIZATION_TAGLINE } from '../content/visionMission';
 import { collections, siteMeta } from '../lib/collections';
@@ -40,6 +41,14 @@ export function AboutPage() {
             {SITE_NAME} welcomes you in faith, service, and love — offering prayer, spiritual support, and
             holistic care while giving all glory to God, the true source of healing.
           </p>
+          <div className="mt-4 w-full max-w-md rounded-xl border border-gold/35 bg-pure/80 px-6 py-5 text-left shadow-sm">
+            <p className="text-xs font-semibold uppercase tracking-widest text-gold-deep">
+              {aboutGathering.eyebrow}
+            </p>
+            <p className="font-display mt-2 text-xl font-semibold text-navy">{aboutGathering.title}</p>
+            <p className="mt-2 text-base font-semibold text-royal">{aboutGathering.when}</p>
+            <p className="mt-1 text-sm text-navy/75">{aboutGathering.attire}</p>
+          </div>
         </div>
 
         <VisionMissionSection />

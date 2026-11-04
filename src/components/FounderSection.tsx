@@ -19,7 +19,7 @@ export function FounderSection() {
             <img
               src={founder.photoSrc}
               alt={founder.photoAlt}
-              className="aspect-[3/4] w-full object-cover object-[center_15%]"
+              className="aspect-[3/4] w-full object-cover object-center"
               loading="lazy"
               decoding="async"
             />

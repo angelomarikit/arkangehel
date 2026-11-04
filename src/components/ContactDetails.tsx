@@ -1,3 +1,4 @@
+import { aboutGathering } from '../content/about';
 import { contact } from '../content/contact';
 import { MessagingChannels } from './MessagingChannels';
 
@@ -19,6 +20,12 @@ export function ContactDetails({ variant = 'dark', className = '' }: ContactDeta
     <address className={`not-italic ${className}`}>
       <p className={`text-xs font-semibold uppercase tracking-widest ${label}`}>About us</p>
       <p className={`mt-2 font-display text-lg font-semibold ${heading}`}>{contact.legalName}</p>
+
+      <p className={`mt-5 text-xs font-semibold uppercase tracking-widest ${label}`}>
+        {aboutGathering.title}
+      </p>
+      <p className={`mt-2 text-sm font-semibold ${text}`}>{aboutGathering.when}</p>
+      <p className={`mt-1 text-sm ${text}`}>{aboutGathering.attire}</p>
 
       <p className={`mt-5 text-xs font-semibold uppercase tracking-widest ${label}`}>Address</p>
       <p className={`mt-2 text-sm leading-relaxed ${text}`}>
