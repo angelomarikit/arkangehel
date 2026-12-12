@@ -11,7 +11,7 @@ export function ContactPage() {
     <>
       <PageBanner
         title="Contact & connect"
-        subtitle="Visit us in Biñan, Laguna — call, or message us on Viber, WhatsApp, or Telegram."
+        subtitle="Visit us in Biñan, Laguna or Malibay, Pasay City — call, or message us on Viber, WhatsApp, or Telegram."
       />
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
         <div className="grid gap-12 lg:grid-cols-2 lg:items-start">
@@ -36,7 +36,14 @@ export function ContactPage() {
           <div className="theme-section-deep flex flex-col items-center justify-center overflow-hidden rounded-2xl p-10 text-center shadow-xl sm:p-14">
             <ChurchLogo variant="light" size="hero" showText={false} className="justify-center" />
             <p className="mt-8 font-display text-2xl text-ivory">{contact.legalName}</p>
-            <p className="mt-4 max-w-sm text-sm leading-relaxed text-ivory/75">{contact.addressOneLine}</p>
+            <ul className="mt-4 max-w-sm space-y-4 text-left text-sm leading-relaxed text-ivory/75">
+              {contact.branches.map((branch) => (
+                <li key={branch.id}>
+                  <p className="font-semibold text-ivory/90">{branch.label}</p>
+                  <p className="mt-1">{branch.addressOneLine}</p>
+                </li>
+              ))}
+            </ul>
             <div className="mt-8 w-full max-w-xs text-left">
               <MessagingChannels variant="light" size="md" />
             </div>

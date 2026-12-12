@@ -117,7 +117,7 @@ export function HealingPage() {
           <Link to="/contact" className="font-semibold text-royal hover:text-gold">
             Contact us
           </Link>{' '}
-          — Biñan, Laguna.
+          — Biñan, Laguna and Malibay, Pasay City.
         </p>
       </div>
     </>

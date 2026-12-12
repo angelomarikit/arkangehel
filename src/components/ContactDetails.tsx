@@ -27,14 +27,21 @@ export function ContactDetails({ variant = 'dark', className = '' }: ContactDeta
       <p className={`mt-2 text-sm font-semibold ${text}`}>{aboutGathering.when}</p>
       <p className={`mt-1 text-sm ${text}`}>{aboutGathering.attire}</p>
 
-      <p className={`mt-5 text-xs font-semibold uppercase tracking-widest ${label}`}>Address</p>
-      <p className={`mt-2 text-sm leading-relaxed ${text}`}>
-        {contact.addressLines.map((line) => (
-          <span key={line} className="block">
-            {line}
-          </span>
+      <p className={`mt-5 text-xs font-semibold uppercase tracking-widest ${label}`}>Locations</p>
+      <ul className="mt-3 space-y-5">
+        {contact.branches.map((branch) => (
+          <li key={branch.id}>
+            <p className={`text-sm font-semibold ${heading}`}>{branch.label}</p>
+            <p className={`mt-1 text-sm leading-relaxed ${text}`}>
+              {branch.addressLines.map((line) => (
+                <span key={line} className="block">
+                  {line}
+                </span>
+              ))}
+            </p>
+          </li>
         ))}
-      </p>
+      </ul>
 
       <div className="mt-5">
         <MessagingChannels variant={variant} />
